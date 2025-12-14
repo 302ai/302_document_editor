@@ -1,5 +1,5 @@
 import { NextRequest, NextResponse } from 'next/server';
-import HTMLtoDOCX from 'html-to-docx';
+import HTMLtoDOCX from '@turbodocx/html-to-docx';
 import { JSDOM } from 'jsdom';
 
 // 处理图片：将图片转换为base64
